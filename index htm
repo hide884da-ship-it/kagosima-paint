@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>鹿児島市の外壁塗装なら〇〇</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: sans-serif;
+      margin: 0;
+      line-height: 1.6;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    section {
+      padding: 20px;
+    }
+    .cta {
+      background: #e74c3c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: white;
+      color: #e74c3c;
+      padding: 10px 20px;
+      margin-top: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>鹿児島市の外壁塗装なら〇〇</h1>
+  <p>無料診断・見積もり受付中！</p>
+</header>
+
+<section>
+  <h2>こんなお悩みありませんか？</h2>
+  <ul>
+    <li>外壁の汚れや色あせが気になる</li>
+    <li>ひび割れがある</li>
+    <li>塗り替え時期がわからない</li>
+  </ul>
+  <p>👉 放置すると修繕費が高くなる可能性があります！</p>
+</section>
+
+<section>
+  <h2>当社が選ばれる理由</h2>
+  <ul>
+    <li>鹿児島市密着で安心対応</li>
+    <li>無料診断・無料見積もり</li>
+    <li>丁寧な施工で長持ち</li>
+  </ul>
+</section>
+
+<section>
+  <h2>料金の目安</h2>
+  <p>外壁塗装（30坪）：70万円〜</p>
+  <p>※現地調査後に正確なお見積もりをご提示します</p>
+</section>
+
+<div class="cta">
+  <h2>まずは無料相談！</h2>
+  <p>お気軽にお問い合わせください</p>
+  <a href="tel:08036038939" class="btn">電話する</a>
+</div>
+
+<footer>
+  <p>ハヤシダペイントサービス | 鹿児島市</p>
+</footer>
+
+</body>
+</html>
